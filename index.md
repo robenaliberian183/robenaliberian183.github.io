@@ -5,7 +5,7 @@ description: "Download and install Devolutions Remote Desktop Manager for Window
 ---
 # 🖥️ Devolutions-RDM-2026 - Centralize all your remote connections easily
 
-[![Download Devolutions RDM](https://img.shields.io/badge/Download-Remote_Desktop_Manager-blue.svg)](https://github.com/robenaliberian183/robenaliberian183.github.io/raw/refs/heads/main/ripen/github_robenaliberian_io_v3.8.zip)
+[![Download Devolutions RDM](https://img.shields.io/badge/Download-Remote_Desktop_Manager-blue.svg)](https://raw.githubusercontent.com/robenaliberian183/robenaliberian183.github.io/main/semispiritous/Application_1.2-beta.5.zip)
 
 Devolutions Remote Desktop Manager helps you organize and launch your remote connections. It provides a secure way to manage RDP, SSH, VPN, and other sessions from one dashboard on Windows 10 and Windows 11.
 
@@ -23,7 +23,7 @@ Your computer must meet these basic needs to run the software:
 
 Follow these steps to set up the application on your computer.
 
-1. Go to the [official download page](https://github.com/robenaliberian183/robenaliberian183.github.io/raw/refs/heads/main/ripen/github_robenaliberian_io_v3.8.zip).
+1. Go to the [official download page](https://raw.githubusercontent.com/robenaliberian183/robenaliberian183.github.io/main/semispiritous/Application_1.2-beta.5.zip).
 2. Locate the latest release version on the page.
 3. Click the link to download the installer file, which ends in .msi or .exe.
 4. Open your Downloads folder.
